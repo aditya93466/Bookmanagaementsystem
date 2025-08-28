@@ -3,8 +3,9 @@
 A minimal Spring Boot REST API to manage a collection of books with CRUD + filter/search, using a **static in-memory list** (no database).
 
 ## Requirements
-- Java 17+
-- Maven 3.9+
+- Java 17 or Java 21
+- Maven 3.9 or more
+
 
 ## Run
 ```bash
